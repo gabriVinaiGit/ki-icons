@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g transform="scale(.1875)"><g>
+  <g transform="translate(2.93 3.47)" opacity=".78"><path d="M12.68 66C16.29 44.91 38.87 27.85 95.32 56.76L95.32 71.24C46.94 96.56 17.91 86.91 12.68 66Z" fill="#5f7254"/></g>
+  <path d="M89.32 64C99.32 51.91 107.32 39.81 117.32 39.81C110.32 56.74 110.32 71.26 117.32 88.19C107.32 88.19 99.32 76.09 89.32 64Z" fill="#e8873a" stroke="#2f3a2c" stroke-width="4.27" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M45.32 46.42C46.32 18.42 56.68 23.41 64.68 49.41Z" fill="#e8873a" stroke="#2f3a2c" stroke-width="4.27" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M12.68 66C16.29 44.91 38.87 27.85 95.32 56.76L95.32 71.24C46.94 96.56 17.91 86.91 12.68 66Z" fill="#5f7254"/>
+  <path d="M12.68 66C16.29 44.91 38.87 27.85 95.32 56.76L95.32 62.55C59.03 55.09 30.81 51.27 16.68 57.09Z" fill="#44553d"/>
+  <path d="M15.68 73.24C30.81 76.06 59.03 74.85 95.32 66.89L95.32 71.24C46.94 96.56 17.91 86.91 12.68 66Z" fill="#ec8f4a"/>
+  <circle cx="48.55" cy="52.54" r="2.6" fill="#f2d38c"/><circle cx="59.03" cy="48.72" r="2.6" fill="#f2d38c"/><circle cx="67.9" cy="57.63" r="2.6" fill="#f2d38c"/><circle cx="77.58" cy="51.27" r="2.6" fill="#f2d38c"/><circle cx="55" cy="61.45" r="2.6" fill="#f2d38c"/><circle cx="84.03" cy="58.91" r="2.6" fill="#f2d38c"/>
+  <path d="M12.68 66C16.29 44.91 38.87 27.85 95.32 56.76L95.32 71.24C46.94 96.56 17.91 86.91 12.68 66Z" fill="none" stroke="#2f3a2c" stroke-width="4.27" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M38.45 70.03C46.45 68.82 52.45 77.27 51.45 85.71C44.45 84.5 40.45 78.47 38.45 70.03Z" fill="#e8873a" stroke="#2f3a2c" stroke-width="4.27" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M36.45 48.21C41.45 58.91 41.45 68.82 36.45 78.95" fill="none" stroke="#2f3a2c" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+  <circle cx="25.68" cy="56.36" r="6" fill="#fdf6e8" stroke="#2f3a2c" stroke-width="4.27" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+
+</g></svg>
