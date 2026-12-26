@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <path d="M16 2.15c-6.75 0-13.5 13.5-13.5 20.25 0 12.15 27 12.15 27 0 0-6.75-6.75-20.25-13.5-20.25ZM9.25 14.3q-5.4 9.45 1.35 13.5l1.35-2.02Q7.9 22.4 11.28 15.65Z" fill="#fffdf6" fill-rule="evenodd" stroke="#2f3a2c" stroke-width="1.0125000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27.6 43.37c-2.9-1.74-2.9-4.64-1.74-6.38l2.9 1.74c2.9-0.58 4.64-2.9 4.64-6.38v-3.48c0-2.32 1.45-4.06 3.48-4.06s3.48 1.74 3.48 3.77c0 1.74-1.16 2.32-1.16 4.06v3.48c2.32 1.16 3.48 2.32 3.48 4.06 0 1.74-1.74 3.2-3.48 3.2Z" fill="#fffdf6" opacity="0.85"/>
+  <path d="M31.6 42.62v2.03M35.66 42.62v2.03" fill="none" stroke="#e2904b" stroke-width="1.044" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26.96 42.62c-2.9-1.74-2.9-4.64-1.74-6.38l2.9 1.74c2.9-0.58 4.64-2.9 4.64-6.38v-3.48c0-2.32 1.45-4.06 3.48-4.06s3.48 1.74 3.48 3.77c0 1.74-1.16 2.32-1.16 4.06v3.48c2.32 1.16 3.48 2.32 3.48 4.06 0 1.74-1.74 3.19-3.48 3.19Z" fill="#fffdf6" stroke="#2f3a2c" stroke-width=".8699999999999999" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M39.14 26.96l3.48 1.28-3.48 1.33Z" fill="#e2904b" stroke="#2f3a2c" stroke-width=".754" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37.11 26.44a0.81 0.81 0 1 0 0 1.62 0.81 0.81 0 1 0 0-1.62z" fill="#2f3a2c"/>
+  <path d="M30.44 37.98c2.32-1.16 6.38-0.58 8.12 1.74-1.74 2.32-5.8 2.32-8.12 0Z" fill="#e9e4d6" stroke="#2f3a2c" stroke-width=".754" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1.5 1 45 45" width="48" height="48">
+  <path d="M7 28l-3-1.5M7 34l-3.500.5M41 27l3-2M41 33l3.5-.5M41 37l2.5 1.5M13 15l-3-2M37 14l3-2M37 20l3 .5M22 11l-1-3M28 11l1.5-3M25 11V7.5" fill="none" stroke="#b98f35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8.1 25.3h34v15h-34Z" fill="#ecc968" opacity="0.85"/>
+  <path d="M14.1 12.3h24v13h-24Z" fill="#ecc968" opacity="0.85"/>
+  <path d="M7 24h34v15H7Z" fill="#ecc968" stroke="#2f3a2c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M13 11h24v13H13Z" fill="#ecc968" stroke="#2f3a2c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15 24v15M33 24v15M19 11v13M31 11v13" fill="none" stroke="#a9744a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10 28h3M19 28.5h4M26 27.5h4M36.5 28h2.5M18.5 32.5h5M27 32h3M9.5 33.5h3M36 33h3M18.5 36.5h3M25 36h5M9.5 37h2.5M36.5 37h1.5M22 14.5h4M27 14.5h1.5M22 18h2.5M26 18.5h3M22 21.5h4.5M15 15h1.5M15 20h2M33.5 16h1.5M33.5 20.5h2" fill="none" stroke="#b98f35" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

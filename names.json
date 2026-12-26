@@ -175,16 +175,20 @@
     "world-woods"
   ],
   "deco": [
+    "deco-barn",
     "deco-beehive",
     "deco-bench",
     "deco-birdhouse",
     "deco-buoy-net",
     "deco-compost-sack",
     "deco-compost",
+    "deco-coop",
     "deco-drip-irrigation",
     "deco-drying-net",
     "deco-drying-rack",
     "deco-duck-house",
+    "deco-egg-basket",
+    "deco-feed-sack",
     "deco-fence",
     "deco-fish-crate",
     "deco-fisher-hut",
@@ -203,10 +207,14 @@
     "deco-gnome-winter",
     "deco-golden-statue",
     "deco-greenhouse",
+    "deco-hay-bales",
+    "deco-hay-cart",
     "deco-hedge",
     "deco-herb-pot",
     "deco-insect-hotel",
     "deco-kayak",
+    "deco-kennel",
+    "deco-milk-cans",
     "deco-missoltini-rack",
     "deco-owl-box",
     "deco-path",
@@ -221,14 +229,19 @@
     "deco-scarecrow",
     "deco-seed-packet",
     "deco-seed-tray",
+    "deco-silo",
     "deco-solar-lamp",
     "deco-swing",
     "deco-tomato-stake",
     "deco-tool-bucket",
     "deco-tool-shed",
+    "deco-tractor",
     "deco-tree-row",
+    "deco-trough",
     "deco-water-lilies",
+    "deco-water-pump",
     "deco-watering-can",
+    "deco-weather-vane",
     "deco-well",
     "deco-wheelbarrow",
     "deco-worm-bin"
@@ -237,5 +250,37 @@
     "tree-birch",
     "tree-oak",
     "tree-pine"
+  ],
+  "animal": [
+    "animal-buffalo",
+    "animal-cow",
+    "animal-duck",
+    "animal-goat",
+    "animal-goose",
+    "animal-hen",
+    "animal-quail",
+    "animal-sheep"
+  ],
+  "egg": [
+    "egg-duck",
+    "egg-goose",
+    "egg-hen",
+    "egg-quail"
+  ],
+  "milk": [
+    "milk-buffalo",
+    "milk-cow",
+    "milk-goat",
+    "milk-sheep"
+  ],
+  "gift": [
+    "gift-bees",
+    "gift-branches",
+    "gift-compost",
+    "gift-duckweed",
+    "gift-leaves",
+    "gift-manure",
+    "gift-reeds",
+    "gift-ring"
   ]
 }

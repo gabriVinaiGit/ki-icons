@@ -53,6 +53,10 @@ Search, preview at any size, copy a ready-made snippet or download the SVG / PNG
 | world    | `world-` + the place, standing on its island    | `ki:world-garden`    |
 | deco     | `deco-` + the object, standing on its base      | `ki:deco-bench`      |
 | tree     | `tree-` + the species, standing on its base     | `ki:tree-oak`        |
+| animal   | `animal-` + the farm animal                    | `ki:animal-cow`      |
+| egg      | `egg-` + who lays it                           | `ki:egg-hen`         |
+| milk     | `milk-` + who gives it                         | `ki:milk-goat`       |
+| gift     | `gift-` + what one world sends the next        | `ki:gift-ring`       |
 
 The full list, grouped by family, is in `names.json`.
 

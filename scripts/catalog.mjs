@@ -20,6 +20,10 @@ const FAMILIES = {
   world: { label: 'Worlds', note: 'Places, each standing on its island' },
   deco: { label: 'Decorations', note: 'Objects, each standing on its base' },
   tree: { label: 'Trees', note: 'Species, each standing on its base' },
+  animal: { label: 'Animals', note: 'Who lives on the farm' },
+  egg: { label: 'Eggs', note: 'By who lays them' },
+  milk: { label: 'Milk', note: 'By who gives it' },
+  gift: { label: 'Gifts', note: 'What one world sends the next' },
 }
 const family = key => FAMILIES[key] ?? { label: key, note: '' }
 

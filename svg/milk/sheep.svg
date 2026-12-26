@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <path d="M7.9 3.5h12.15l6.75 6.75V30.5H5.2V10.25Z" fill="#f7efe0" stroke="#2f3a2c" stroke-width="1.0125000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7.9 3.5h12.15l2.7 5.4H6.55Z" fill="#85b5bb" stroke="#2f3a2c" stroke-width="1.0125000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20.05 8.9l6.75 1.35V30.5h-6.75Z" fill="#d2e4df" stroke="#2f3a2c" stroke-width="1.0125000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5.2 14.3q6.75-2.7 14.85 0v9.45q-8.1 2.7-14.85 0Z" fill="#85b5bb" stroke="#2f3a2c" stroke-width="1.0125000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M13.3 14.3q-6.75 6.75-0.68 8.1 6.08 0 0.68-8.1Z" fill="#fdf6e8" stroke="#2f3a2c" stroke-width="1.0125000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9.25 4.85h8.1M20.05 8.9v4.05M9.25 27.8H16" fill="none" stroke="#2f3a2c" stroke-width="1.0125000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27.6 34.67c-2.32-0.58-2.32-4.06 0-4.64 0-2.9 3.48-4.06 4.64-2.32 1.16-2.32 4.64-2.32 5.22 0 2.32-1.16 4.64 0.58 4.06 2.9 2.32 1.16 1.74 4.06-0.58 4.64Z" fill="#fffdf6" opacity="0.85"/>
+  <path d="M28.12 34.5c-2.32-1.16-4.06 0-4.64 1.74 1.74 1.16 3.48 1.16 5.22 0ZM39.72 34.5c2.32-1.16 4.06 0 4.64 1.74-1.74 1.16-3.48 1.16-5.22 0Z" fill="#5b4a3a" stroke="#2f3a2c" stroke-width=".754" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28.7 32.76h10.44c0.58 5.22-1.16 10.44-5.22 10.44s-5.8-5.22-5.22-10.44Z" fill="#5b4a3a" stroke="#2f3a2c" stroke-width=".8699999999999999" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26.96 33.92c-2.32-0.58-2.32-4.06 0-4.64 0-2.9 3.48-4.06 4.64-2.32 1.16-2.32 4.64-2.32 5.22 0 2.32-1.16 4.64 0.58 4.06 2.9 2.32 1.16 1.74 4.06-0.58 4.64Z" fill="#fffdf6" stroke="#2f3a2c" stroke-width=".8699999999999999" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31.31 33.86a1.22 1.22 0 1 0 0 2.44 1.22 1.22 0 1 0 0-2.44z" fill="#fffdf6"/>
+  <path d="M31.31 34.44a0.75 0.75 0 1 0 0 1.51 0.75 0.75 0 1 0 0-1.5z" fill="#2f3a2c"/>
+  <path d="M36.53 33.86a1.22 1.22 0 1 0 0 2.44 1.22 1.22 0 1 0 0-2.44z" fill="#fffdf6"/>
+  <path d="M36.53 34.44a0.75 0.75 0 1 0 0 1.51 0.75 0.75 0 1 0 0-1.5z" fill="#2f3a2c"/>
+  <path d="M33.05 38.56a0.58 0.58 0 1 0 0 1.16 0.58 0.58 0 1 0 0-1.16z" fill="#f1c7a8"/>
+  <path d="M34.79 38.56a0.58 0.58 0 1 0 0 1.16 0.58 0.58 0 1 0 0-1.16z" fill="#f1c7a8"/>
+  <path d="M32.76 40.88q1.16 0.75 2.32 0" fill="none" stroke="#f1c7a8" stroke-width=".696" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
