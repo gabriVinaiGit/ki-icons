@@ -23,6 +23,8 @@ const FAMILIES = {
   animal: { label: 'Animals', note: 'Who lives on the farm' },
   egg: { label: 'Eggs', note: 'By who lays them' },
   milk: { label: 'Milk', note: 'By who gives it' },
+  jar: { label: 'Preserves', note: 'By what is in the jar' },
+  dairy: { label: 'Dairy', note: 'Butter and cheeses' },
   gift: { label: 'Gifts', note: 'What one world sends the next' },
 }
 const family = key => FAMILIES[key] ?? { label: key, note: '' }

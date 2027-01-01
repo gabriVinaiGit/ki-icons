@@ -56,6 +56,8 @@ Search, preview at any size, copy a ready-made snippet or download the SVG / PNG
 | animal   | `animal-` + the farm animal                    | `ki:animal-cow`      |
 | egg      | `egg-` + who lays it                           | `ki:egg-hen`         |
 | milk     | `milk-` + who gives it                         | `ki:milk-goat`       |
+| jar      | `jar-` + what is preserved in it               | `ki:jar-strawberry`  |
+| dairy    | `dairy-` + the butter or the cheese            | `ki:dairy-butter`    |
 | gift     | `gift-` + what one world sends the next        | `ki:gift-ring`       |
 
 The full list, grouped by family, is in `names.json`.
